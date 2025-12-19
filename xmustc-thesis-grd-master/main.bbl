@@ -1,0 +1,43 @@
+\begin{thebibliography}{5}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{#1}
+\expandafter\ifx\csname urlstyle\endcsname\relax\else
+  \urlstyle{same}\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \DeclareUrlCommand\doi{\urlstyle{rm}}
+  \def\eprint#1#2{#2}
+\else
+  \def\doi#1{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+  \let\eprint\href
+\fi
+
+\bibitem[Gaiotto et~al.(2015)Gaiotto, Kapustin, Seiberg, and Willett]{Gaiotto_2015}
+Gaiotto D, Kapustin A, Seiberg N, et~al.
+\newblock Generalized global symmetries\allowbreak[J].
+\newblock Journal of High Energy Physics, 2015, 2015\allowbreak (2): 172.
+\newblock \url{https://doi.org/10.1007/JHEP02(2015)172}.
+
+\bibitem[Lin et~al.(2023)Lin and Shao]{Lin_2023}
+Lin Y~H, Shao S~H.
+\newblock Bootstrapping noninvertible symmetries\allowbreak[J].
+\newblock Physical Review D, 2023, 107\allowbreak (12): 125025.
+\newblock \url{https://doi.org/10.1103/PhysRevD.107.125025}.
+
+\bibitem[Babak et~al.(2024)Babak and Sun]{Babak_2024}
+Babak H, Sun Y.
+\newblock Topological defect lines in bosonized parafermionic cfts\allowbreak[J].
+\newblock Advances in Theoretical and Mathematical Physics, 2024, 28\allowbreak (6): 1987-2023.
+
+\bibitem[Rovai(2013)]{Rovai_2012}
+Rovai A.
+\newblock Introduction to conformal field theory\allowbreak[C]//\allowbreak
+PoS Modave2012: Proceedings of the Eighth Modave Summer School in Mathematical Physics.
+\newblock Modave, Belgium, 2013: 001.
+\newblock \url{https://pos.sissa.it/172/001}.
+
+\bibitem[Francesco et~al.(1997)Francesco, Mathieu, and S{\'e}n{\'e}chal]{DiFrancesco_1997}
+Francesco P~D, Mathieu P, S{\'e}n{\'e}chal D.
+\newblock Conformal field theory\allowbreak[M].
+\newblock Springer-Verlag New York, 1997.
+
+\end{thebibliography}

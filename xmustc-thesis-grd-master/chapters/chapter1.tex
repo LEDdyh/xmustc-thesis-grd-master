@@ -1,0 +1,85 @@
+\chapter{绪论}
+\enchapter{Introduction}
+
+\label{chap:intro}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{研究背景与动机}
+\ensection{Research Background and Motivation}
+
+
+对称性始终是量子场论与统计物理的核心线索。从 诺特定理将连续对称性与守恒律联系起来，到弦论和标准模型将对称性提升为构造原则，
+对称性观念不断发展并外延至更广泛的语境。近十余年，“广义对称性”的提出，为我们理解强耦合与非微扰现象提供了新的结构性视角：
+对称性不再局限于零维局域算符的可逆群，而是通过拓扑移动的拓扑缺陷线（topological defect lines, TDLs）来描述。
+拓扑缺陷线在二维共形场论（Conformal field theory，CFT）中实现并普遍存在，其代数由融合范畴刻画\supercite{Gaiotto_2015,Lin_2023}。
+
+\section{$\mathbb{Z}_2$-对称性下的orbifold与费米化}
+\ensection{Orbifold and Fermionization under $\mathbb{Z}_2$-Symmetry}
+我们从一个经典Jordan-Wigner 变换出发\dots（扭曲）边界条件与（扭曲）边界态通过 Cardy 条件相关联：
+\begin{equation}
+    \langle \alpha | e^{-L_1 H_{\text{closed}}} | \beta \rangle = 
+    \mathrm{Tr}_{\mathcal{H}_{\alpha|\beta}} e^{-L_2 H_{\text{open}}},     
+    \quad _{\!tw} \langle \alpha | e^{-L_1 H_{\text{closed}}} | \beta \rangle_{tw} = \mathrm{Tr}_{\mathcal{H}_{\alpha|\beta}} g e^{-L_2 H_{\text{open}}}
+    \label{eq:Cardy}
+\end{equation}
+其中 $g$ 是 $\mathcal{H}_{\alpha|\beta}$ 上的 $\mathbb{Z}_2$ 作用。Cardy 条件式~$\eqref{eq:Cardy}$ 约束了边界态的归一化。
+让我们进一步考虑费米理论$\mathcal{T}_F$ 的边界条件和边界态。为了找到 
+$|i\rangle^{\text{A}}_{\text{tw}}$ 的 $\mathbb{Z}_{2}$ 荷，我们利用以下技巧 。
+根据定义，扭曲希尔伯特空间中一个态的 $\mathbb{Z}_{2}$ 荷可以通过考虑图~$\ref{fig:Z2_defect}$所示的
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.75\textwidth]{images/1-1.png} 
+    \caption[
+        $\mathbb{Z}_2$ 缺陷、$\mathbb{Z}_2$ 荷与扭曲希尔伯特空间的自旋
+    ]{
+        $\mathbb{Z}_2$ 缺陷、$\mathbb{Z}_2$ 荷与扭曲希尔伯特空间的自旋。
+        {\normalfont\songti\rmfamily\zihao{-5}  
+            $\mathbb{Z}_2$ 荷由最左图给出，它可以形变到中间图。
+            因此荷与态的自旋相关。当我们在顶底切片上放置 $\mathbb{Z}_2$-不变边界条件时，
+            我们总是可以解开缺陷，并且自旋总是整数取值的。\color{blue}（如果是文献中的图，请引用）
+        }
+    }
+    \label{fig:Z2_defect}
+\end{figure}
+
+\subsection{折叠 $\mathbb{Z}_{2}$：$\mathcal{T}_A \leftrightarrow \mathcal{T}_D$}
+\ensubsection{Gauging $\mathbb{Z}_2$: $\mathcal{T}_A \leftrightarrow \mathcal{T}_D$}
+让我们从一个具有 $\mathbb{Z}_{2}$ 全局对称性的玻色理论\dots\dots
+
+
+通过折叠 $\mathbb{Z}_2$ 对称性得到 ，随后再通过对 $\mathbb{Z}_3$ 对称性进行仲费米化，
+进一步得到费米理论 pf(SU(3)$_1$)。
+这三个理论对应的融合范畴分别与 $\widehat{\mathfrak{su}}(2)_4$ 相关，具体如下：
+\begin{table}[h]
+    \centering
+    \caption{WZW模型三个理论对应的融合范畴}
+    \begin{tabular}{ccc} 
+        \toprule % 加粗顶线
+        \textbf{SU(2)$_4$} & \textbf{SU(3)$_1$} & \textbf{pf(SU(3)$_1$)} \\
+        \midrule % 中间细线
+        $\mathcal{C}(\widehat{\mathfrak{su}}(2)_4)$ 
+        & $\operatorname{TY}(\mathbb{Z}_3) \boxtimes \hat{\mathbb{Z}}_2$ 
+        & $\operatorname{pfTY}(\mathbb{Z}_3) \boxtimes \mathbb{Z}_3^{\mathrm{PF}} \boxtimes \hat{\mathbb{Z}}_2$ \\
+        \bottomrule % 加粗底线
+    \end{tabular}
+\end{table}
+
+
+\section{本文的章节安排与理论创新}
+\ensection{Organization of the Thesis and Theoretical Innovations}
+在这一广阔环境中，从 $\mathbb{Z}_2$ 情形系统外推出一般 $\mathbb{Z}_N$ 情形，并在对称性拓扑场论（Symmetry Topological Field Theory，SymTFT)框架下，
+用“夹心（sandwich）构造”把3D体理论的拓扑边界态与2D CFT 的配分函数建立一一对应，是本文的核心内容。
+前者为从 Ising/费米化范式走向 $\mathbb{Z}_N$ 仲费米化与“仲融合范畴”的自然路径；后者则把 Fuchs-Runkel-Schweigert 的 
+RCFT-TFT 方案与新近发展起来的 SymTFT 统一视角结合，
+从而以纯拓扑方式编码可规范的对称性子范畴、\text{'t~Hooft} 反常与配分函数变换关系。
+\dots\dots
+
+\gls{FFT}是离散傅立叶变换的一种快速算法。
+\gls{IFFT}是离散傅立叶逆变换的一种快速算法。
+
+
+
